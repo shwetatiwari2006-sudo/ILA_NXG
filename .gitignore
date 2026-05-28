@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+*.so
+.Python
+.venv/
+env/
+venv/
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+
+# Data and runs
+data/oulad/
+data/processed/
+runs/
+*.parquet
+*.pkl
+*.ckpt
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
